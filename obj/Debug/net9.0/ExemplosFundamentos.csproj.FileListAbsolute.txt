@@ -1,0 +1,14 @@
+C:\Users\Leona\OneDrive\Documentos\Dio\ExemplosFundamentos\bin\Debug\net9.0\ExemplosFundamentos.exe
+C:\Users\Leona\OneDrive\Documentos\Dio\ExemplosFundamentos\bin\Debug\net9.0\ExemplosFundamentos.deps.json
+C:\Users\Leona\OneDrive\Documentos\Dio\ExemplosFundamentos\bin\Debug\net9.0\ExemplosFundamentos.runtimeconfig.json
+C:\Users\Leona\OneDrive\Documentos\Dio\ExemplosFundamentos\bin\Debug\net9.0\ExemplosFundamentos.dll
+C:\Users\Leona\OneDrive\Documentos\Dio\ExemplosFundamentos\bin\Debug\net9.0\ExemplosFundamentos.pdb
+C:\Users\Leona\OneDrive\Documentos\Dio\ExemplosFundamentos\obj\Debug\net9.0\ExemplosFundamentos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Leona\OneDrive\Documentos\Dio\ExemplosFundamentos\obj\Debug\net9.0\ExemplosFundamentos.AssemblyInfoInputs.cache
+C:\Users\Leona\OneDrive\Documentos\Dio\ExemplosFundamentos\obj\Debug\net9.0\ExemplosFundamentos.AssemblyInfo.cs
+C:\Users\Leona\OneDrive\Documentos\Dio\ExemplosFundamentos\obj\Debug\net9.0\ExemplosFundamentos.csproj.CoreCompileInputs.cache
+C:\Users\Leona\OneDrive\Documentos\Dio\ExemplosFundamentos\obj\Debug\net9.0\ExemplosFundamentos.dll
+C:\Users\Leona\OneDrive\Documentos\Dio\ExemplosFundamentos\obj\Debug\net9.0\refint\ExemplosFundamentos.dll
+C:\Users\Leona\OneDrive\Documentos\Dio\ExemplosFundamentos\obj\Debug\net9.0\ExemplosFundamentos.pdb
+C:\Users\Leona\OneDrive\Documentos\Dio\ExemplosFundamentos\obj\Debug\net9.0\ExemplosFundamentos.genruntimeconfig.cache
+C:\Users\Leona\OneDrive\Documentos\Dio\ExemplosFundamentos\obj\Debug\net9.0\ref\ExemplosFundamentos.dll
